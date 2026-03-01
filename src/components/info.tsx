@@ -1,4 +1,4 @@
-import React from "react";
+//import React from "react";
 
 function Info({ name, email, phone, countryNName, linkedinUrl, gitHubUrl, otherInfoTxt }: { name: string; email: string; phone: string; countryNName: string; linkedinUrl: string; gitHubUrl: string; otherInfoTxt: string }) {
     

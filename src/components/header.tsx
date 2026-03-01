@@ -1,4 +1,4 @@
-import React from 'react'
+//import React from 'react'
 import Info from  './info'
 import Introduction from './introduction'
 import { MYNAME, MYEMAIL, MYPHONE, MYCOUNTRY, MYLINKEDINURL, MYGITHUBURL, MYOTHERINFO, INTRO_TXT } from './constants'
