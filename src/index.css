@@ -164,6 +164,7 @@ a:hover::after {
 }
 
 /* Section Containers */
+.content-section,
 .education,
 .jobs-section,
 .projects-section {
@@ -174,6 +175,7 @@ a:hover::after {
   align-items: center;
 }
 
+.content-section h1,
 .education h1,
 .jobs-section h1,
 .projects-section h1 {

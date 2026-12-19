@@ -1,17 +1,16 @@
 import './App.css'
 import Header from './components/header'
-import Education from './components/education'
-import Jobs from './components/jobs'
-import Projects from './components/projects'
+import Section from './components/section'
+import content from './content'
 
 function App() {
 
   return (
     <>
       <Header />
-      <Education />
-      <Jobs />
-      <Projects />
+      {content.sections.map((section, i) => (
+        <Section key={i} section={section} />
+      ))}
     </>
   )
 }

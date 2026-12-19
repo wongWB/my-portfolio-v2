@@ -1,3 +1,9 @@
+# Portfolio
+
+To add or change anything shown on the site (jobs, education, projects, contact details), edit `src/content/portfolio.json`. See **[CONTENT.md](CONTENT.md)** for a step-by-step guide.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
