@@ -1,25 +1,18 @@
 //import React from 'react'
 import Info from  './info'
 import Introduction from './introduction'
-import { MYNAME, MYEMAIL, MYPHONE, MYCOUNTRY, MYLINKEDINURL, MYGITHUBURL, MYOTHERINFO, INTRO_TXT } from './constants'
-function Header() {
+import content from '../content'
 
-  const myName = MYNAME
-  const myEmail = MYEMAIL
-  const myPhone = MYPHONE
-  const myCountryNName = MYCOUNTRY
-  const myLinkedinUrl = MYLINKEDINURL
-  const myGitHubUrl = MYGITHUBURL
-  const myOtherInfoTxt = MYOTHERINFO
-  const introductionText = INTRO_TXT
+function Header() {
+  const { profile } = content
   return (
     <>
     <header className='header'>
-      <h1>Hi, I'm {myName}</h1>
-      <Info name={myName} email={myEmail} phone={myPhone} countryNName={myCountryNName} linkedinUrl={myLinkedinUrl} gitHubUrl={myGitHubUrl} otherInfoTxt={myOtherInfoTxt}/>
+      <h1>Hi, I'm {profile.name}</h1>
+      <Info name={profile.name} email={profile.email} phone={profile.phone} countryNName={profile.country} linkedinUrl={profile.linkedinUrl} gitHubUrl={profile.githubUrl} otherInfoTxt={profile.otherInfo}/>
     </header>
     <div >
-      <Introduction IntroductionText={introductionText} />
+      <Introduction IntroductionText={profile.introduction} />
     </div>
     </>
   )
