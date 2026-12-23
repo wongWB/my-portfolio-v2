@@ -1,0 +1,69 @@
+{
+  "profile": {
+    "name": "Wong Wei Bin",
+    "email": "wong_wb@outlook.com",
+    "phone": "+6519341277",
+    "country": "Singapore",
+    "linkedinUrl": "https://www.linkedin.com/in/wei-bin-wong-010862196/",
+    "githubUrl": "https://github.com/wongWB",
+    "otherInfo": "Skillsfuture Careers & Skills Passport: https://www.myskillsfuture.gov.sg/csp/public/profile/ltj61go3c1b477",
+    "introduction": "Background in Electrical & Electronic Engineering, experienced enterprise IT support, programming, and QA automation. Passionate about PC hardware, software development and engineering, and delivering practical technical solutions in fast-paced environments. Always open to learning new things."
+  },
+  "sections": [
+    {
+      "title": "Education",
+      "cards": [
+        {
+          "title": "Bachelor of Engineering in Electrical and Electronic Engineering",
+          "details": ["Nanyang Technological University, 2022-2025"]
+        },
+        {
+          "title": "Diploma in Computer Engineering",
+          "details": ["Temasek Polytechnic, 2016-2020"]
+        }
+      ]
+    },
+    {
+      "title": "Jobs",
+      "cards": [
+        {
+          "title": "IT Executive",
+          "details": [
+            "Nanyang Technological University, Sep 2024-Jan 2026",
+            "Facilitate and supported School of Chemistry, Chemical Engineering and Biotechnology (CCEB) with in person/remote support for computer and software support for over 100 staff, faculty and researcher."
+          ]
+        },
+        {
+          "title": "Intern QA Automation Specialist",
+          "details": [
+            "MobioInteractive, May 2025 - Aug 2025",
+            "Wrote C# script using gamedriver.io API to automate QA testing over a 12-week period, allowing the developer to run the script to perform QA automatically as opposed to running the test manually"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Administrative Experience",
+      "cards": [
+        {
+          "title": "Admin Spec",
+          "details": [
+            "SCDF HQ, July 2020 - July 2022",
+            "Administered the Director's Outlook Calendar for meetings and events and liaison between officers from public service and external vendors to ensure proper scheduling of director's calendar.",
+            "Conducted various administrative ad hoc responsibilities such as assisting officers with record keeping, front desk service, and handle meeting room bookings.",
+            "Completed service with Outstanding grade for performance and conduct and awarded Good Performance Award."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "cards": [
+        {
+          "title": "project placeholder",
+          "details": ["project description goes here"]
+        }
+      ]
+    }
+  ]
+}
