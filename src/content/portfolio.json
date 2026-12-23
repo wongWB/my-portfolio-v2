@@ -27,9 +27,16 @@
       "title": "Jobs",
       "cards": [
         {
+          "title": "Test Engineer",
+          "details": [
+            "Ingrasys, Apr 2026 – Current",
+            "Analyzed automated test logs for 200–400 servers per day and 100–200 fully integrated racks per week in a PXE-based production test environment, diagnosing hardware failures and directing technicians on corrective actions. Lead and train over 20 test technicians in One Point Lessons as part of kaizen"
+          ]
+        },
+        {
           "title": "IT Executive",
           "details": [
-            "Nanyang Technological University, Sep 2024-Jan 2026",
+            "Nanyang Technological University, Sep 2024 - Jan 2026",
             "Facilitate and supported School of Chemistry, Chemical Engineering and Biotechnology (CCEB) with in person/remote support for computer and software support for over 100 staff, faculty and researcher."
           ]
         },
